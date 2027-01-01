@@ -4,7 +4,7 @@
   "description": "A single-screen workbench for custom web cursors. 27 live cursors, every parameter tunable, and the JS / React / CSS snippet is generated from the values you tuned. No build step, no dependencies.",
   "url": "https://github.com/oleksand4rux-del/cursor-lab",
   "homepageUrl": "https://cursor-lab-coral.vercel.app",
-  "stargazerCount": 36,
+  "stargazerCount": 37,
   "forkCount": 2,
   "pushedAt": "2026-12-14T01:14:18Z",
   "primaryLanguage": {
